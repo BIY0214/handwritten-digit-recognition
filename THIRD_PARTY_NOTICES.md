@@ -29,7 +29,7 @@ Included MNIST JSONs contain project-generated metrics, configurations, counts, 
 
 | Files in `code/figures/` | Origin |
 |---|---|
-| `demo_mnist_metrics.jpg` | Newly captured actual local interface; official-MNIST full-scale metrics with the zero-count true-0/predicted-4 filter selected. No digit examples are shown. The visible 27-model count describes the full private installation, not the contents of this distribution. |
+| `demo_mnist_metrics.jpg` | Newly captured actual local interface; official-MNIST full-scale metrics with the zero-count true-0/predicted-4 filter selected. The capture is restricted to the controls and statistics panels; no digit examples are shown. It comes from the full private installation, not a claim that this distribution includes its models. |
 | `mnist_benchmark.png/.svg`, `confusion_mnist_mlp.png/.svg`, `mnist_paired_errors.png/.svg` | Existing figures from saved aggregate MNIST results; no sample pixels. |
 | `bayes_decision.png/.svg` | Self-drawn one-dimensional densities with specified means, variances, and priors. |
 | `fisher_projection.png/.svg` | Self-drawn synthetic two-dimensional Gaussian geometry. |
